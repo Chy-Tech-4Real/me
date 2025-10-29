@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.amazon.com	TRUE	/	FALSE	1999999999	session-id	141-5641300-0416203
+.amazon.com	TRUE	/	FALSE	1999999999	ubid-main	134-9722900-7395308
+.amazon.com	TRUE	/	FALSE	1999999999	session-token	xcliecuWb2+QPRefx7j9AbRF2nBQJAdpm0Vi/JQtV5hKolGQFjr4Z1odiOwaKPu44gkNaJx1N//88g26kxN7Ew03Wt1AgwPRW6USrcNnLFgko8t1flc7hB0uREov7r1Ha0RtYoCKXNVq2aryPB/5olHma/+yVEuYKcEMBi3EYKwlE1g5/IRXNwBmrI6JtTymRJRkxL6Mipkj0bEH2Ht25+P3+Ezr1eGSgJ6tS4+eblvXyEdL0crvYK6YqqL9eJTHjw3Xhwu27PP4WNE4BjKHzLxpXWQ6GZEi/P57bVpNK4wcD/l/BMo06VXPjGcdgM/RkC7bn/CE0LmgO7GKOs6KEHAj8AYm9Ikx
+sell.amazon.com	TRUE	/	FALSE	1999999999	__Host_mlang	zh_CN
+
